@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {
+  .judul {
+    font-size: 24px;
+  }
+
+  .form-input {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 200px;
+  }
+}
